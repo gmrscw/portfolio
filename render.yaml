@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ghulame-portfolio
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
