@@ -13,11 +13,11 @@ export const links = {
 export const projects = [
   { name: 'RAG-Chatbot', code: gh + '/rag-chatbot', stack: 'Flask, LangChain, FAISS, HuggingFace, Groq',
     text: 'Answers academic doubts from uploaded notes and previous year question papers, with subject-wise indexing and hybrid retrieval.' },
-  { name: 'Prep Room', code: gh, stack: 'Flask, Groq, SQLite, FAISS, scikit-learn',
+  { name: 'Prep Room', code: gh + '/prep-room', stack: 'Flask, Groq, SQLite, FAISS, scikit-learn',
     text: 'A mock interview platform that asks role-specific and resume-aware questions, scores each answer out of 10 and writes a final report.' },
-  { name: 'Expense Insights', code: gh, stack: 'Flask, SQLite, Groq, Chart.js',
+  { name: 'Expense Insights', code: gh + '/expense-insights', stack: 'Flask, SQLite, Groq, Chart.js',
     text: 'An expense tracker with spending charts, AI-written saving tips and plain-English questions answered through read-only SQL.' },
-  { name: 'CodeWitness', code: gh, stack: 'Flask, Groq, SQLite, FAISS', status: 'In progress',
+  { name: 'CodeWitness', code: gh + '/codewitness', stack: 'Flask, Groq, SQLite, FAISS', status: 'In progress',
     text: 'An automated code reviewer for pasted code, files or GitHub links, covering bugs, security, performance and best practices.' },
 ]
 
