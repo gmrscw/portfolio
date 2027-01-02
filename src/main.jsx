@@ -115,7 +115,7 @@ function App() {
       <section className="wrap" id="education" aria-labelledby="edu-title">
         <h2 id="edu-title">Education</h2>
         <article className="item"><h3>DSEU</h3><div><p>B.Tech in Computer Science and Engineering, expected May 2027</p>
-          <p className="muted">CGPA 7.66 up to 6th semester. Class XII: 83.2%. Class X: 94.4%.</p></div></article>
+          <p className="muted">Delhi Skill and Entrepreneurship University, New Delhi</p></div></article>
       </section>
 
       <section className="wrap" id="skills" aria-labelledby="skills-title">
